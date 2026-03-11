@@ -46,7 +46,7 @@ def process_pdf(path):
 def main():
 
     files = glob.glob(os.path.join(PDF_DIR, "*.pdf"))
-    handler = FileHandler
+    handler = FileHandler()
     headers = [
         "First name",
         "Last name",

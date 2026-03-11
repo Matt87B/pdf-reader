@@ -27,7 +27,6 @@ class FileHandler:
 
         return results
 
-
     def extract_missed_work(self, text):
         pattern = re.compile(
             r'([A-Z]{3}\d{3})\s+'             #course code
