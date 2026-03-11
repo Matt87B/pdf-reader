@@ -8,7 +8,7 @@ FIELDS = {
     "Last name": r"Last\s*name:\s*([A-Za-z'-]+)",
     "Student number": r"Student\s*number:\s*(\d+)",
     "Email": r"Email:\s*([\w\.-]+@[\w\.-]+)",
-    "Program": r"Program:\s*([A-Za-z ]+)",
+    "Program": r"Program:\s*([A-Za-z]+\s[A-Za-z]+\s)",
     "Program level": r"Program\s*level:\s*(\d+)"
 }
 
